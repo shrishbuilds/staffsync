@@ -5,6 +5,26 @@ day-to-day HR work of an organisation: employee records, attendance, leave appro
 announcements and training programmes. It has three access levels — **employee**, **manager**
 and **HR** — each with its own dashboard and permissions.
 
+## Screenshots
+
+All screenshots come from the seeded demo data.
+
+**HR dashboard** — headcount, today's attendance, pending leave, department breakdown and quick actions.
+
+![HR dashboard](docs/screenshots/hr-dashboard.png)
+
+**Manager dashboard** — team size, 30-day attendance performance and the leave queue.
+
+![Manager dashboard](docs/screenshots/manager-dashboard.png)
+
+**Employee dashboard** — monthly attendance, leave balance, training progress and announcements.
+
+![Employee dashboard](docs/screenshots/employee-dashboard.png)
+
+**Attendance** — HR view with date, status and department filters, plus per-row correction.
+
+![Attendance](docs/screenshots/attendance.png)
+
 ## What each role can do
 
 | Capability | Employee | Manager | HR |
